@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1757692053837,
+    "name": "sreenandh",
+    "rollNo": "6788",
+    "email": "sreenandh@gmail.com",
+    "dob": "2018-01-02",
+    "photos": [
+      "/uploads/1757692053824-121778927.jpeg",
+      "/uploads/1757692053824-514582629.png",
+      "/uploads/1757692053830-436872476.jpeg",
+      "/uploads/1757692053831-427275837.jpg",
+      "/uploads/1757692053831-403348374.jpg",
+      "/uploads/1757692053832-151895782.jpg"
+    ]
+  },
+  {
+    "id": 1757690174821,
+    "name": "Sreenandh m",
+    "rollNo": "3434",
+    "email": "sreenandhnandhu123",
+    "dob": "2025-09-02",
+    "photos": [
+      "/uploads/1757690174810-511026748.jpeg",
+      "/uploads/1757690174811-540133502.png",
+      "/uploads/1757690174819-847974279.jpeg",
+      "/uploads/1757690174819-411541727.jpg"
+    ]
+  },
+  {
+    "id": 1757690017062,
+    "name": "SReenandh",
+    "rollNo": "5636",
+    "email": "sreenandhnandhu123@gmail.com",
+    "dob": "2025-09-11",
+    "photos": [
+      "/uploads/1757690017044-423277479.jpeg",
+      "/uploads/1757690017048-105992375.png",
+      "/uploads/1757690017059-679552895.jpeg",
+      "/uploads/1757690017060-246975009.jpg"
+    ]
+  },
+  {
+    "id": 1757689719261,
+    "name": "Sreenandh ",
+    "rollNo": "64646",
+    "email": "sreenandhnandhu123@gmail.com",
+    "dob": "2003-01-06",
+    "photos": [
+      "/uploads/1757689719257-586517585.jpeg",
+      "/uploads/1757689719258-641631598.jpg"
+    ]
+  },
+  {
+    "id": 1757689373813,
+    "name": "Sreenandh",
+    "rollNo": "52352",
+    "email": "sreenadnh@gmail.com",
+    "dob": "2025-09-04",
+    "photos": []
+  },
+  {
+    "id": 1757689351481,
+    "name": "Sreenandh M",
+    "rollNo": "70124342020",
+    "email": "sreenandh@gmail.com",
+    "dob": "2025-01-28",
+    "photos": [
+      "/uploads/1757689351471-808091306.jpeg",
+      "/uploads/1757689351474-294015745.jpeg",
+      "/uploads/1757689351476-775167854.png"
+    ]
+  }
+]
